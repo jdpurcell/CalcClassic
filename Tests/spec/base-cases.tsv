@@ -1,0 +1,179 @@
+id	basis	actions	grouping	expected	radix	bits	rejected
+E01	core	Bin Byte 11111111 Dec	0	255.	10	8	0
+E02	core	Bin Byte 100000000	0	10000000	2	8	1
+V01	core	255 Bin Byte	0	11111111	2	8	0
+E03	core	Oct Byte 377 Dec	0	255.	10	8	0
+E04	core	Oct Byte 400	0	40	8	8	1
+V02	core	255 Oct Byte	0	377	8	8	0
+E05	core	Hex Byte FF Dec	0	255.	10	8	0
+E06	core	Hex Byte 100	0	10	16	8	1
+V03	core	255 Hex Byte	0	FF	16	8	0
+V04	core	Hex Byte Dec 1 ± Hex Dec	0	255.	10	8	0
+V05	core	Hex Byte 80 Dec	0	128.	10	8	0
+V06	core	Hex Byte Dec 256 Hex	0	0	16	8	0
+W01	core	Hex Byte FF + 1 =	0	0	16	8	0
+W02	core	Hex Byte 0 − 1 =	0	FF	16	8	0
+W03	core	Hex Byte 80 × 2 =	0	0	16	8	0
+W04	core	Hex Byte FF ÷ 2 =	0	7F	16	8	0
+W05	core	Hex Byte FF Mod 10 =	0	F	16	8	0
+S01	core	Hex Byte 1 Lsh 7 =	0	80	16	8	0
+S02	core	Hex Byte 1 Lsh 8 =	0	0	16	8	0
+S03	core	Hex Byte 80 Inv Lsh 1 =	0	40	16	8	0
+S04	core	Hex Byte FF Inv Lsh 8 =	0	0	16	8	0
+S05	core	Hex Byte FF Lsh 1 =	0	FE	16	8	0
+B01	core	Hex Byte A5 Not	0	5A	16	8	0
+B02	core	Hex Byte A5 And 3C =	0	24	16	8	0
+B03	core	Hex Byte A5 Or 3C =	0	BD	16	8	0
+B04	core	Hex Byte A5 Xor 3C =	0	99	16	8	0
+E07	core	Bin Word 1111111111111111 Dec	0	65535.	10	16	0
+E08	core	Bin Word 10000000000000000	0	1000000000000000	2	16	1
+V07	core	65535 Bin Word	0	1111111111111111	2	16	0
+E09	core	Oct Word 177777 Dec	0	65535.	10	16	0
+E10	core	Oct Word 200000	0	20000	8	16	1
+V08	core	65535 Oct Word	0	177777	8	16	0
+E11	core	Hex Word FFFF Dec	0	65535.	10	16	0
+E12	core	Hex Word 10000	0	1000	16	16	1
+V09	core	65535 Hex Word	0	FFFF	16	16	0
+V10	core	Hex Word Dec 1 ± Hex Dec	0	65535.	10	16	0
+V11	core	Hex Word 8000 Dec	0	32768.	10	16	0
+V12	core	Hex Word Dec 65536 Hex	0	0	16	16	0
+W06	core	Hex Word FFFF + 1 =	0	0	16	16	0
+W07	core	Hex Word 0 − 1 =	0	FFFF	16	16	0
+W08	core	Hex Word 8000 × 2 =	0	0	16	16	0
+W09	core	Hex Word FFFF ÷ 2 =	0	7FFF	16	16	0
+W10	core	Hex Word FFFF Mod 10 =	0	F	16	16	0
+S06	core	Hex Word 1 Lsh F =	0	8000	16	16	0
+S07	core	Hex Word 1 Lsh 10 =	0	0	16	16	0
+S08	core	Hex Word 8000 Inv Lsh 1 =	0	4000	16	16	0
+S09	core	Hex Word FFFF Inv Lsh 10 =	0	0	16	16	0
+S10	core	Hex Word FFFF Lsh 1 =	0	FFFE	16	16	0
+B05	core	Hex Word A5A5 Not	0	5A5A	16	16	0
+B06	core	Hex Word A5A5 And 3C3C =	0	2424	16	16	0
+B07	core	Hex Word A5A5 Or 3C3C =	0	BDBD	16	16	0
+B08	core	Hex Word A5A5 Xor 3C3C =	0	9999	16	16	0
+E13	core	Bin Dword 11111111111111111111111111111111 Dec	0	4294967295.	10	32	0
+E14	core	Bin Dword 100000000000000000000000000000000	0	10000000000000000000000000000000	2	32	1
+V13	core	4294967295 Bin Dword	0	11111111111111111111111111111111	2	32	0
+E15	core	Oct Dword 37777777777 Dec	0	4294967295.	10	32	0
+E16	core	Oct Dword 40000000000	0	4000000000	8	32	1
+V14	core	4294967295 Oct Dword	0	37777777777	8	32	0
+E17	core	Hex Dword FFFFFFFF Dec	0	4294967295.	10	32	0
+E18	core	Hex Dword 100000000	0	10000000	16	32	1
+V15	core	4294967295 Hex Dword	0	FFFFFFFF	16	32	0
+V16	core	Hex Dword Dec 1 ± Hex Dec	0	4294967295.	10	32	0
+V17	core	Hex Dword 80000000 Dec	0	2147483648.	10	32	0
+V18	core	Hex Dword Dec 4294967296 Hex	0	0	16	32	0
+W11	core	Hex Dword FFFFFFFF + 1 =	0	0	16	32	0
+W12	core	Hex Dword 0 − 1 =	0	FFFFFFFF	16	32	0
+W13	core	Hex Dword 80000000 × 2 =	0	0	16	32	0
+W14	core	Hex Dword FFFFFFFF ÷ 2 =	0	7FFFFFFF	16	32	0
+W15	core	Hex Dword FFFFFFFF Mod 10 =	0	F	16	32	0
+S11	core	Hex Dword 1 Lsh 1F =	0	80000000	16	32	0
+S12	core	Hex Dword 1 Lsh 20 =	0	0	16	32	0
+S13	core	Hex Dword 80000000 Inv Lsh 1 =	0	40000000	16	32	0
+S14	core	Hex Dword FFFFFFFF Inv Lsh 20 =	0	0	16	32	0
+S15	core	Hex Dword FFFFFFFF Lsh 1 =	0	FFFFFFFE	16	32	0
+B09	core	Hex Dword A5A5A5A5 Not	0	5A5A5A5A	16	32	0
+B10	core	Hex Dword A5A5A5A5 And 3C3C3C3C =	0	24242424	16	32	0
+B11	core	Hex Dword A5A5A5A5 Or 3C3C3C3C =	0	BDBDBDBD	16	32	0
+B12	core	Hex Dword A5A5A5A5 Xor 3C3C3C3C =	0	99999999	16	32	0
+E19	core	Bin Qword 1111111111111111111111111111111111111111111111111111111111111111 Dec	0	18446744073709551615.	10	64	0
+E20	core	Bin Qword 10000000000000000000000000000000000000000000000000000000000000000	0	1000000000000000000000000000000000000000000000000000000000000000	2	64	1
+V19	core	18446744073709551615 Bin Qword	0	1111111111111111111111111111111111111111111111111111111111111111	2	64	0
+E21	core	Oct Qword 1777777777777777777777 Dec	0	18446744073709551615.	10	64	0
+E22	core	Oct Qword 2000000000000000000000	0	200000000000000000000	8	64	1
+V20	core	18446744073709551615 Oct Qword	0	1777777777777777777777	8	64	0
+E23	core	Hex Qword FFFFFFFFFFFFFFFF Dec	0	18446744073709551615.	10	64	0
+E24	core	Hex Qword 10000000000000000	0	1000000000000000	16	64	1
+V21	core	18446744073709551615 Hex Qword	0	FFFFFFFFFFFFFFFF	16	64	0
+V22	core	Hex Qword Dec 1 ± Hex Dec	0	18446744073709551615.	10	64	0
+V23	core	Hex Qword 8000000000000000 Dec	0	9223372036854775808.	10	64	0
+V24	core	Hex Qword Dec 18446744073709551616 Hex	0	0	16	64	0
+W16	core	Hex Qword FFFFFFFFFFFFFFFF + 1 =	0	0	16	64	0
+W17	core	Hex Qword 0 − 1 =	0	FFFFFFFFFFFFFFFF	16	64	0
+W18	core	Hex Qword 8000000000000000 × 2 =	0	0	16	64	0
+W19	core	Hex Qword FFFFFFFFFFFFFFFF ÷ 2 =	0	7FFFFFFFFFFFFFFF	16	64	0
+W20	core	Hex Qword FFFFFFFFFFFFFFFF Mod 10 =	0	F	16	64	0
+S16	core	Hex Qword 1 Lsh 3F =	0	8000000000000000	16	64	0
+S17	core	Hex Qword 1 Lsh 40 =	0	0	16	64	0
+S18	core	Hex Qword 8000000000000000 Inv Lsh 1 =	0	4000000000000000	16	64	0
+S19	core	Hex Qword FFFFFFFFFFFFFFFF Inv Lsh 40 =	0	0	16	64	0
+S20	core	Hex Qword FFFFFFFFFFFFFFFF Lsh 1 =	0	FFFFFFFFFFFFFFFE	16	64	0
+B13	core	Hex Qword A5A5A5A5A5A5A5A5 Not	0	5A5A5A5A5A5A5A5A	16	64	0
+B14	core	Hex Qword A5A5A5A5A5A5A5A5 And 3C3C3C3C3C3C3C3C =	0	2424242424242424	16	64	0
+B15	core	Hex Qword A5A5A5A5A5A5A5A5 Or 3C3C3C3C3C3C3C3C =	0	BDBDBDBDBDBDBDBD	16	64	0
+B16	core	Hex Qword A5A5A5A5A5A5A5A5 Xor 3C3C3C3C3C3C3C3C =	0	9999999999999999	16	64	0
+E25	core	Bin Byte 1021	0	101	2	8	1
+E26	core	Oct 78	0	7	8	64	1
+E27	core	Hex Byte F . F	0	FF	16	8	1
+E28	core	Hex Byte 100 BS F	0	1F	16	8	1
+E29	core	Dec A	0	0.	10	64	1
+E30	core	Hex 000A	0	A	16	64	0
+E31	core	Hex FF ClearEntry A	0	A	16	64	0
+E32	core	Hex Byte AB Clear 1	0	1	16	8	0
+E33	core	Hex Byte 8 ± 2 =	0	7E	16	8	0
+E34	core	Hex Byte 1 ±	0	-1	16	8	0
+E35	core	Hex Byte 1 ± =	0	FF	16	8	0
+G01	core	Hex 1234ABCD	1	1234 ABCD	16	64	0
+G02	core	Oct 1234567	1	1 234 567	8	64	0
+G03	core	Bin 111100001111	1	1111 0000 1111	2	64	0
+G04	core	Hex ABCD Dec	1	43,981.	10	64	0
+V25	core	255 Hex Byte Bin Oct Dec	0	255.	10	8	0
+V26	core	Hex Word 1234 Byte Word	0	34	16	16	0
+V27	core	Hex Byte FF Word	0	FF	16	16	0
+V28	core	Hex Byte FF Word Not	0	FF00	16	16	0
+V29	core	Hex Word 1234 MS Byte MR	0	34	16	8	0
+V30	core	Hex Word 1234 MS Byte MR Word MR	0	1234	16	16	0
+V31	core	Hex Byte FF Dec + 1 =	0	256.	10	8	0
+V32	core	Hex Byte FF + Word 1 =	0	100	16	16	0
+V33	core	Hex Byte A + Dec 10 =	0	20.	10	8	0
+V34	core	Hex Byte FF + 1 Dec =	0	256.	10	8	0
+V35	core	Hex Byte FF + 1 = Word	0	0	16	16	0
+V36	core	Hex Byte FF + 1 = MS Dec MR	0	0.	10	8	0
+V37	core	Hex Byte FF + 1 = Dec + 1 =	0	1.	10	8	0
+V38	core	Hex Byte FF Dec Not	0	-256.	10	8	0
+V39	core	1 . 9 Hex Dec	0	1.	10	64	0
+V40	core	0 . 5 ± Hex	0	0	16	64	0
+V41	core	Hex Byte Dec 3 . 9 ± Hex	0	FD	16	8	0
+V42	core	Hex Byte Dec 1 . 5 Hex	0	1	16	8	0
+V43	D13	Hex Byte Dec 1 . 5 ± Hex	0	FF	16	8	0
+V44	D13	Hex Byte Dec 1 . 9 ± Hex	0	FF	16	8	0
+V45	D13	1 . 5 ± Hex Dec	0	18446744073709551615.	10	64	0
+W21	core	Hex Byte FF ÷ 2 × 2 =	0	FE	16	8	0
+W22	core	Hex Byte 80 × 2 ÷ 2 =	0	0	16	8	0
+W23	core	Hex Byte FF + 1 = =	0	1	16	8	0
+W24	core	Hex Byte 1 − 2 = Inv Lsh 1 =	0	7F	16	8	0
+W25	core	Hex Byte 8 Inv Lsh 1 = =	0	2	16	8	0
+W26	core	Hex Byte 1 Lsh FF =	0	0	16	8	0
+W27	core	Hex Byte 2 Lsh 0 =	0	2	16	8	0
+W28	core	Hex Byte 2 + 3 × 4 =	0	E	16	8	0
+W29	core	Hex Byte 5 Mod 0 =	0	undefined	16	8	0
+W30	core	Hex Byte 5 ÷ 0 =	0	divide-by-zero	16	8	0
+W31	core	Hex Byte 0 ÷ 0 =	0	undefined	16	8	0
+W32	D15	Hex Byte 1 + 1 ÷ 2 × 2 =	0	1	16	8	0
+W33	D15	Hex Byte 1 + 80 × 2 ÷ 2 =	0	1	16	8	0
+W34	D15	Hex Byte 1 + FF × 2 ÷ 2 =	0	80	16	8	0
+W35	D15	Hex Byte FF + 1 = Word =	0	1	16	16	0
+W36	D15	Hex Byte FF + 1 = Dec =	0	1.	10	8	0
+W37	D15	Hex Byte 80 × 2 = Dec =	0	0.	10	8	0
+W38	D15	Hex Byte 1 − 2 = Dec =	0	253.	10	8	0
+W39	D15	Hex Byte FF ÷ 2 = Dec =	0	63.5	10	8	0
+D01	core	0 Not	0	-1.	10	64	0
+D02	core	5 ± Not	0	4.	10	64	0
+D03	core	5 . 9 ± Not	0	4.	10	64	0
+D04	core	1 Lsh 64 =	0	18446744073709551616.	10	64	0
+D05	core	3 . 5 Lsh 2 =	0	12.	10	64	0
+D06	core	3 Lsh 1 . 5 =	0	6.	10	64	0
+D07	core	5 ± Mod 3 =	0	-2.	10	64	0
+D08	core	5 Mod 3 ± =	0	2.	10	64	0
+D09	core	5 . 5 Mod 2 =	0	1.5	10	64	0
+D10	D14	5 ± And 3 =	0	3.	10	64	0
+D11	D14	3 And 5 ± =	0	3.	10	64	0
+D12	D14	5 ± Or 3 =	0	-5.	10	64	0
+D13	D14	3 Or 5 ± =	0	-5.	10	64	0
+D14	D14	5 ± Xor 3 =	0	-8.	10	64	0
+D15	D14	3 Xor 5 ± =	0	-8.	10	64	0
+D16	D14	5 . 9 And 3 . 4 =	0	1.	10	64	0
+D17	D14	3 Inv Lsh 1 =	0	1.	10	64	0
+D18	D14	3 ± Inv Lsh 1 =	0	-2.	10	64	0
+D19	D14	3 Lsh 1 ± =	0	1.	10	64	0

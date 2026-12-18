@@ -1,0 +1,143 @@
+id	basis	actions	expected
+T01	core	0 sin	0
+T02	core	30 sin	0.5
+T03	core	30 ± sin	-0.5
+T04	core	90 sin	1
+T05	core	180 sin	0
+T06	core	270 sin	-1
+T07	core	450 sin	1
+T08	core	90 cos	0
+T09	core	360 cos	1
+T10	core	45 tan	1
+T11	core	180 tan	0
+T12	core	90 tan	invalid-input
+T13	core	90 ± tan	invalid-input
+T14	core	270 tan	invalid-input
+T15	core	Grad 100 tan	invalid-input
+T16	core	Grad 200 cos	-1
+T17	core	Rad π sin	0
+T18	core	Rad π cos	-1
+T19	core	Rad π tan	0
+T20	core	Rad π ÷ 2 = tan	invalid-input
+T21	core	60 sin	0.86602540378443864676372317075294
+T22	core	45 cos	0.70710678118654752440084436210485
+T23	core	30 tan	0.57735026918962576450914878050196
+T24	core	Rad 1 sin	0.8414709848078965066525023216303
+T25	core	Rad 1 cos	0.54030230586813971740093660744298
+T26	core	Rad 1 tan	1.5574077246549022305069748074584
+T27	core	89 . 999999 tan	57295779.513082315059033981499673
+T28	core	90 . 000001 tan	-57295779.513082315059033981499673
+T29	core	89 . 99999999999999 tan	5729577951308232.0876798154814105
+T30	core	90 . 00000000000001 tan	-5729577951308232.0876798154814105
+T31	core	89 . 9999999999999999999999999999 tan	572957795130823208767981548141.05
+T32	core	90 . 0000000000000000000000000001 tan	-572957795130823208767981548141.05
+A01	core	1 Inv sin	9e+1
+A02	core	1 ± Inv sin	-9e+1
+A03	core	1 Inv cos	0
+A04	core	1 ± Inv cos	1.8e+2
+A05	core	1 ± Inv tan	-45
+A06	core	Grad 1 ± Inv cos	2e+2
+A07	core	Rad 1 Inv sin	1.5707963267948966192313216916398
+A08	core	0 . 5 Inv sin	3e+1
+A09	core	0 . 5 Inv cos	6e+1
+A10	core	1 . 000001 Inv sin	invalid-input
+A11	core	1 . 000001 ± Inv cos	invalid-input
+A12	core	0 . 999999 Inv sin	89.918971524793486563277500868082
+H01	core	1 Hyp sin	1.1752011936438014568823818505956
+H02	core	0 Hyp sin	0
+H03	core	1 Hyp cos	1.5430806348152437784779056207571
+H04	core	0 Hyp cos	1
+H05	core	1 Hyp tan	0.76159415595576488811945828260479
+H06	core	0 Hyp tan	0
+H07	core	1 ± Inv Hyp sin	-0.88137358701954302523260932497979
+H08	core	1 Inv Hyp cos	0
+H09	core	1 . 0001 Inv Hyp cos	0.014142017775252324244063474842788
+H10	core	0 Inv Hyp cos	invalid-input
+H11	core	0 . 999999 Inv Hyp tan	7.2543286192620472067417570836363
+H12	core	1 ± Inv Hyp tan	invalid-input
+H13	core	1 . 000001 Inv Hyp tan	invalid-input
+H14	D10	1 Inv Hyp tan	invalid-input
+P01	core	0 ^ 0 =	1
+P02	core	0 ^ 0 . 5 =	0
+P03	core	0 ^ 1 ± =	invalid-input
+P04	core	2 ± ^ 3 =	-8
+P05	core	2 ± ^ 3 ± =	-0.125
+P06	core	8 ± ^ 2 =	64
+P07	core	4 ^ 1 . 5 =	8
+P08	core	16 ^ 0 . 25 =	2
+P09	core	9 ^ 0 . 5 ± =	0.33333333333333333333333333333333
+P10	core	4 ± ^ 0 . 5 =	invalid-input
+P11	core	4 ± ^ 0 . 5 ± =	invalid-input
+P12	core	8 ± ^ ( 1 ± ÷ 3 ) =	-0.5
+P13	core	2 Inv x²	1.4142135623730950488016887242097
+P14	core	2 Inv x³	1.2599210498948731647672106072782
+P15	core	2 Inv x² x²	2
+P16	core	4 ± Inv x²	invalid-input
+P17	core	0 Inv x³	0
+P18	core	27 Inv ^ 3 =	3
+P19	core	8 Inv ^ 3 ± =	0.5
+P20	core	8 Inv ^ 0 =	divide-by-zero
+P21	core	0 Inv ^ 0 =	divide-by-zero
+P22	core	0 Inv ^ 2 ± =	invalid-input
+P23	core	8 ± Inv ^ 3 ± =	-0.5
+P24	core	8 ± Inv ^ 2 ± =	invalid-input
+P25	core	8 ± Inv ^ 0 . 5 =	64
+P26	D9	8 ± Inv x³	-2
+P27	D9	8 ± Inv ^ 3 =	-2
+P28	D9	32 ± Inv ^ 5 =	-2
+P29	D9	32 ± ^ 0 . 2 =	-2
+P30	D9	8 ± ^ ( 1 ÷ 3 ) =	-2
+P31	D9	8 ± ^ ( 2 ÷ 3 ) =	4
+P32	D9	8 ± ^ ( 2 ± ÷ 3 ) =	0.25
+F01	core	0 !	1
+F02	core	1 !	1
+F03	core	2 !	2
+F04	core	10 !	3.6288e+6
+F05	core	25 !	1.5511210043330985984e+25
+F06	core	30 !	2.6525285981219105863630848e+32
+F07	core	100 !	9.3326215443944152681699238856267e+157
+F08	core	1 ± !	invalid-input
+F09	core	2 ± !	invalid-input
+F10	core	0 . 5 !	0.88622692545275801364908374167057
+F11	core	1 . 5 !	1.3293403881791370204736256125059
+F12	core	0 . 5 ± !	1.7724538509055160272981674833411
+F13	core	1 . 5 ± !	-3.5449077018110320545963349666823
+F14	core	0 . 1 !	0.95135076986687318362924871772654
+L01	core	0 log	invalid-input
+L02	core	0 ln	invalid-input
+L03	core	1 ± ln	invalid-input
+L04	core	1 ± log	invalid-input
+L05	core	1 ln	0
+L06	core	1 log	0
+L07	core	1000 log	3
+L08	core	0 . 01 log	-2
+L09	core	2 ln	0.69314718055994530941723212145818
+L10	core	2 log	0.30102999566398119521373889472449
+L11	core	0 . 00001 ln	-11.512925464970228420089957273422
+L12	core	0 Inv ln	1
+L13	core	1 ± Inv ln	0.36787944117144232159552377016146
+L14	core	10 Inv ln	22026.465794806716516957900645284
+L15	core	100 Inv ln	2.68811714181613544841262555158e+43
+L16	core	2 ± Inv log	0.01
+L17	core	0 . 5 Inv log	3.1622776601683793319988935444327
+L18	core	1 Inv ln ln	1
+L19	core	3 Inv log log	3
+L20	core	1 . 000001 ln	9.9999950000033333308333353333317e-7
+L21	core	0 . 999999 ln	-0.0000010000005000003333335833335333335
+L22	core	1 . 00000000000000000000000000001 ln	9.99999999999999999999999999995e-30
+L23	core	0 . 99999999999999999999999999999 ln	-1.000000000000000000000000000005e-29
+D01	core	0 dms	0
+D02	core	1 . 5 dms	1.3
+D03	core	0 . 5 ± dms	-0.3
+D04	core	Rad 1 . 5 dms	1.3
+D05	core	1 ÷ 3 = dms	0.2
+D06	core	1 ÷ 3600 = dms	0.0001
+D07	core	1 . 3 Inv dms	1.5
+D08	core	1 . 5 ± Inv dms	-1.8333333333333333333333333333333
+D09	core	12 . 3456 Inv dms	12.582222222222222222222222222222
+D10	core	12 . 345678 Inv dms dms	12.345678
+D11	core	1 . 0001 Inv dms	1.0002777777777777777777777777778
+D12	D11	12 . 6 Inv dms	invalid-input
+D13	D11	12 . 5960 Inv dms	invalid-input
+D14	D11	12 . 6060 Inv dms	invalid-input
+D15	D11	12 . 9999 Inv dms	invalid-input

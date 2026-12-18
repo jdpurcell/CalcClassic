@@ -1,0 +1,108 @@
+id	basis	mode	profile	keys	paste	display	memory	radix	bits	angle	Inv	Hyp	error	copy
+KB01	core	Std	us	1234567890		1234567890.	0	10	64	0	0	0	0	
+KB02	core	Std	us	2 + 3 Enter Enter		8.	0	10	64	0	0	0	0	
+KB03	core	Std	us	2 Num+ 3 =		5.	0	10	64	0	0	0	0	
+KB04	core	Std	us	9 - 4 Enter		5.	0	10	64	0	0	0	0	
+KB05	core	Std	us	2 + 3 * 4 Enter		20.	0	10	64	0	0	0	0	
+KB06	core	Std	us	12 / 3 =		4.	0	10	64	0	0	0	0	
+KB07	core	Std	us	12 Backspace 5		15.	0	10	64	0	0	0	0	
+KB08	core	Std	us	9 + 32 Delete 2 =		11.	0	10	64	0	0	0	0	
+KB09	core	Std	us	9 + 32 Esc 2 =		2.	0	10	64	0	0	0	0	
+KB10	core	Std	us	12 F9		-12.	0	10	64	0	0	0	0	
+KB11	core	Std	us	2 R		0.5	0	10	64	0	0	0	0	
+KB12	core	Std	us	4 Shift+R		0.25	0	10	64	0	0	0	0	
+KB13	core	Std	us	9 @		3.	0	10	64	0	0	0	0	
+KB14	core	Std	us	200 + 10 % Enter		220.	0	10	64	0	0	0	0	
+KB15	core	Std	us	1 , 5		1.5	0	10	64	0	0	0	0	
+KB16	core	Std	us	1 . 2 , 3		1.23	0	10	64	0	0	0	0	
+KB17	core	Std	us	2 X 3 Enter		2000.	0	10	64	0	0	0	0	
+KB18	core	Std	us	1 Shift+X F9 3 =		0.001	0	10	64	0	0	0	0	
+KB19	core	Std	eu	1 . 50		1,50	0	10	64	0	0	0	0	
+KB20	core	Std	eu	1 , 50		1,50	0	10	64	0	0	0	0	
+KB21	core	Std	us	7 Ctrl+M Esc Ctrl+R		7.	7	10	64	0	0	0	0	
+KB22	core	Std	us	7 Ctrl+M 2 Ctrl+P Esc Ctrl+R		9.	9	10	64	0	0	0	0	
+KB23	core	Std	us	7 Ctrl+M Ctrl+L Esc Ctrl+R		0.	0	10	64	0	0	0	0	
+KB24	core	Std	us	12 . 0 Ctrl+C 3		12.03	0	10	64	0	0	0	0	12.0
+KB25	core	Std	us	12 . 0 Ctrl+Insert 3		12.03	0	10	64	0	0	0	0	12.0
+KB26	core	Std	us	9 * Ctrl+V =	3	27.	0	10	64	0	0	0	0	
+KB27	core	Std	us	9 * Shift+Insert =	3	27.	0	10	64	0	0	0	0	
+KB28	D18	Std	us	12 + Ctrl+C Enter		24.	0	10	64	0	0	0	0	12
+KB29	core	Std	us	8 / 0 Enter 5 Backspace		Cannot divide by zero.	0	10	64	0	0	0	1	
+KB30	core	Std	us	7 Ctrl+M 8 / 0 Enter Ctrl+L Ctrl+R		Cannot divide by zero.	7	10	64	0	0	0	1	
+KB31	core	Std	us	8 / 0 Enter Esc 5 =		5.	0	10	64	0	0	0	0	
+KB32	core	Std	us	8 / 0 Enter Delete		0.	0	10	64	0	0	0	0	
+KB33	D4	Std	us	8 / 0 Enter Delete 2 =		4.	0	10	64	0	0	0	0	
+KB34	D21	Std	us	30 S 2		302.	0	10	64	0	0	0	0	
+KB35	D21	Std	us	2 # 4		24.	0	10	64	0	0	0	0	
+KB36	D21	Std	us	5 ! 2		52.	0	10	64	0	0	0	0	
+KB37	D21	Std	us	2 I 3		23.	0	10	64	0	0	0	0	
+KB38	D21	Std	us	2 H 3		23.	0	10	64	0	0	0	0	
+KB39	D21	Std	us	2 F5 3		23.	0	10	64	0	0	0	0	
+KB40	D21	Std	us	8 F3 2		82.	0	10	64	0	0	0	0	
+KB41	D21	Std	us	2 Y 3 =		23.	0	10	64	0	0	0	0	
+KB42	D21	Std	us	2 ^ 3 =		23.	0	10	64	0	0	0	0	
+KB43	core	Sci	us	2 + 3 * 4 Enter		14.	0	10	64	0	0	0	0	
+KB44	core	Sci	us	( 2 + 3 ) * 4 =		20.	0	10	64	0	0	0	0	
+KB45	core	Sci	us	17 % 5 Enter		2.	0	10	64	0	0	0	0	
+KB46	core	Sci	us	9 @		81.	0	10	64	0	0	0	0	
+KB47	core	Sci	us	9 I @		3.	0	10	64	0	0	0	0	
+KB48	core	Sci	us	8 Shift+I #		2.	0	10	64	0	0	0	0	
+KB49	core	Sci	us	2 #		8.	0	10	64	0	0	0	0	
+KB50	core	Sci	us	5 !		120.	0	10	64	0	0	0	0	
+KB51	core	Sci	us	30 S		0.5	0	10	64	0	0	0	0	
+KB52	core	Sci	us	30 Shift+S		0.5	0	10	64	0	0	0	0	
+KB53	core	Sci	us	0 O		1.	0	10	64	0	0	0	0	
+KB54	core	Sci	us	0 T		0.	0	10	64	0	0	0	0	
+KB55	core	Sci	us	1 N		0.	0	10	64	0	0	0	0	
+KB56	core	Sci	us	100 L		2.	0	10	64	0	0	0	0	
+KB57	core	Sci	us	2 Y 3 =		8.	0	10	64	0	0	0	0	
+KB58	core	Sci	us	2 Shift+Y 3 =		8.	0	10	64	0	0	0	0	
+KB59	core	Sci	us	2 ^ 3 =		1.	0	10	64	0	0	0	0	
+KB60	core	Sci	us	6 & 3 =		2.	0	10	64	0	0	0	0	
+KB61	core	Sci	us	4 | 1 =		5.	0	10	64	0	0	0	0	
+KB62	core	Sci	us	2 < 3 =		16.	0	10	64	0	0	0	0	
+KB63	core	Sci	us	5 . 7 ;		5.	0	10	64	0	0	0	0	
+KB64	core	Sci	us	0 H S		0.	0	10	64	0	0	0	0	
+KB65	core	Sci	us	0 I Shift+S		0.	0	10	64	0	0	0	0	
+KB66	D8	Sci	us	2 I I 3		23.	0	10	64	0	0	0	0	
+KB67	core	Sci	us	1 E 2		12.	0	10	64	0	0	0	0	
+KB68	core	Sci	us	1 X 2 Enter		100.	0	10	64	0	0	0	0	
+KB69	core	Sci	us	90 S		1.	0	10	64	0	0	0	0	
+KB70	core	Sci	us	I		0.	0	10	64	0	1	0	0	
+KB71	core	Sci	us	Shift+H		0.	0	10	64	0	0	1	0	
+KB72	core	Sci	us	F3		0.	0	10	64	1	0	0	0	
+KB73	core	Sci	us	F4 100 S		1.	0	10	64	2	0	0	0	
+KB74	core	Sci	us	F3 F2 90 S		1.	0	10	64	0	0	0	0	
+KB75	core	Sci	us	F5 F2		0	0	16	32	0	0	0	0	
+KB76	core	Sci	us	F5 F3		0	0	16	16	0	0	0	0	
+KB77	core	Sci	us	F5 F4		0	0	16	8	0	0	0	0	
+KB78	core	Sci	us	F5 F4 F12		0	0	16	64	0	0	0	0	
+KB79	core	Sci	us	F5 A B C D E F		ABCDEF	0	16	64	0	0	0	0	
+KB80	core	Sci	us	F5 Shift+A Shift+B Shift+C Shift+D Shift+E Shift+F		ABCDEF	0	16	64	0	0	0	0	
+KB81	core	Sci	us	F5 F4 F F + 1 =		0	0	16	8	0	0	0	0	
+KB82	core	Sci	us	F5 F4 F F F6		255.	0	10	8	0	0	0	0	
+KB83	core	Sci	us	F7 377 F6		255.	0	10	64	0	0	0	0	
+KB84	core	Sci	us	F8 1010 F6		10.	0	10	64	0	0	0	0	
+KB85	core	Sci	us	F8 1021		101	0	2	64	0	0	0	0	
+KB86	core	Sci	us	F5 F4 0 ~		FF	0	16	8	0	0	0	0	
+KB87	core	Sci	us	F3 F5 F4 F6		0.	0	10	8	1	0	0	0	
+KB88	core	Sci	us	F5 C Ctrl+C		C	0	16	64	0	0	0	0	C
+KB89	core	Sci	us	5 Insert		5.	0	10	64	0	0	0	0	
+KB90	core	Sci	us	5 Ctrl+A		5.	0	10	64	0	0	0	0	
+KB91	core	Sci	us	5 Ctrl+T		5.	0	10	64	0	0	0	0	
+KB92	core	Sci	us	5 Ctrl+D		5.	0	10	64	0	0	0	0	
+KB93	core	Sci	us	0 Shift+O		1.	0	10	64	0	0	0	0	
+KB94	core	Sci	us	0 Shift+T		0.	0	10	64	0	0	0	0	
+KB95	core	Sci	us	1 Shift+N		0.	0	10	64	0	0	0	0	
+KB96	core	Sci	us	100 Shift+L		2.	0	10	64	0	0	0	0	
+KB97	core	Sci	us	1 . 5 M		1.3	0	10	64	0	0	0	0	
+KB98	core	Sci	us	1 . 5 Shift+M		1.3	0	10	64	0	0	0	0	
+KB99	core	Sci	us	1 V		1.e+0	0	10	64	0	0	0	0	
+KB100	core	Sci	us	1 V Shift+V		1.	0	10	64	0	0	0	0	
+KB101	core	Sci	us	P		3.1415926535897932384626433832795	0	10	64	0	0	0	0	
+KB102	core	Sci	us	Shift+P		3.1415926535897932384626433832795	0	10	64	0	0	0	0	
+KB103	core	Sci	us	2 X 3 Backspace 2 =		200.	0	10	64	0	0	0	0	
+KB104	core	Sci	us	2 X 0012345		2.e+1234	0	10	64	0	0	0	0	
+KB105	D21	Sci	us	2 F12 3		23.	0	10	64	0	0	0	0	
+KB106	core	Sci	us	F5 2 . 3		23	0	16	64	0	0	0	0	
+KB107	D21	Sci	us	F5 2 S 3		23	0	16	64	0	0	0	0	

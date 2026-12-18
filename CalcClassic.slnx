@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CalcClassic.csproj" />
+  <Project Path="Tests/CalcClassic.Tests.csproj" />
+</Solution>

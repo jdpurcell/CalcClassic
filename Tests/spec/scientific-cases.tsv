@@ -1,0 +1,89 @@
+id	basis	actions	expected	depth	Inv	Hyp	angle	rejected
+A01	core	2 + 3 × 4 =	14	0	0	0	Deg	0
+A02	core	2 + 3 × 4 = =	26	0	0	0	Deg	0
+A03	core	2 + 3 × 4 ^ 2 =	50	0	0	0	Deg	0
+A04	core	2 + 3 × 4 ^ 2 = =	98	0	0	0	Deg	0
+A05	core	2 ^ 3 ^ 2 =	64	0	0	0	Deg	0
+A06	core	2 ^ 3 ^ 2 = =	4096	0	0	0	Deg	0
+A07	core	20 ÷ 5 × 2 =	8	0	0	0	Deg	0
+A08	core	20 Mod 6 × 2 =	4	0	0	0	Deg	0
+A09	core	2 + 10 Mod 4 =	4	0	0	0	Deg	0
+A10	core	1 Or 2 And 4 =	1	0	0	0	Deg	0
+A11	core	1 Or 1 Xor 1 =	0	0	0	0	Deg	0
+A12	core	1 And 1 + 1 =	0	0	0	0	Deg	0
+A13	core	1 + 2 Lsh 2 =	9	0	0	0	Deg	0
+A14	core	1 Lsh 2 × 3 =	12	0	0	0	Deg	0
+A15	core	2 + 3 × 4 − 1 =	13	0	0	0	Deg	0
+A16	core	2 + 3 × 4 ÷ 2 = =	14	0	0	0	Deg	0
+A17	core	2 + 3 × 4 +	14	0	0	0	Deg	0
+A18	core	2 + 3 ×	3	0	0	0	Deg	0
+A19	core	2 × 3 ^ 2 = =	162	0	0	0	Deg	0
+A20	core	2 + 3 x² =	11	0	0	0	Deg	0
+A21	core	8 + × 3 =	24	0	0	0	Deg	0
+A22	D6	2 + 3 × 4 ÷	12	0	0	0	Deg	0
+A23	D6	1 − 2 × + 3 =	2	0	0	0	Deg	0
+A24	D6	2 + 3 × =	11	0	0	0	Deg	0
+G01	core	( 2 + 3 ) × 4 =	20	0	0	0	Deg	0
+G02	core	2 + ( 3 × 4 )	12	0	0	0	Deg	0
+G03	core	2 + ( 3 × 4 ) = =	26	0	0	0	Deg	0
+G04	core	2 × ( 3 + 4 ) ^ 2 =	98	0	0	0	Deg	0
+G05	core	( ( 2 + 3 ) × ( 4 − 1 ) ) =	15	0	0	0	Deg	0
+G06	core	2 + ( 3 + 4 ) × 5 =	37	0	0	0	Deg	0
+G07	core	2 + 3 × ( 4 + 5 ) =	29	0	0	0	Deg	0
+G08	core	( 2 + 3 ) = =	5	0	0	0	Deg	0
+G09	core	9 + ( 4 × 2 ) x² =	73	0	0	0	Deg	0
+G10	core	2 × ( 4 CE 5 ) =	10	0	0	0	Deg	0
+G11	core	2 × ( 4 C 5 =	5	0	0	0	Deg	0
+G12	core	2 + 3 ) =	5	0	0	0	Deg	1
+G13	core	( 2 + ( 3 × 4 )	12	1	0	0	Deg	0
+G14	core	2 × ( 3 + 4 ) = =	98	0	0	0	Deg	0
+G15	D7	2 + ( 3 × 4 =	14	0	0	0	Deg	0
+G16	D7	( 2 + 3 =	5	0	0	0	Deg	0
+G17	D7	2 ( 3 + 4 ) =	14	0	0	0	Deg	0
+G18	D7	( 2 + 3 ) ( 4 + 5 ) =	45	0	0	0	Deg	0
+G19	D7	( )	text=(	1	0	0	Deg	1
+G20	D7	( 3 + )	3	1	0	0	Deg	1
+T01	core	30 sin	0.5	0	0	0	Deg	0
+T02	core	60 cos	0.5	0	0	0	Deg	0
+T03	core	45 tan	1	0	0	0	Deg	0
+T04	core	1 Inv sin	90	0	0	0	Deg	0
+T05	core	1 Inv cos	0	0	0	0	Deg	0
+T06	core	1 Inv tan	45	0	0	0	Deg	0
+T07	core	Rad π sin	0	0	0	0	Rad	0
+T08	core	Rad 1 Inv sin	~1.570796326794897	0	0	0	Rad	0
+T09	core	Grad 100 sin	1	0	0	0	Grad	0
+T10	core	Grad 1 Inv sin	100	0	0	0	Grad	0
+T11	core	1 Hyp sin	~1.175201193643801	0	0	0	Deg	0
+T12	core	1 Hyp cos	~1.543080634815244	0	0	0	Deg	0
+T13	core	1 Hyp tan	~0.761594155955765	0	0	0	Deg	0
+T14	core	1 Inv Hyp sin	~0.881373587019543	0	0	0	Deg	0
+T15	core	1 Hyp Inv sin	~0.881373587019543	0	0	0	Deg	0
+T16	core	1 Inv Hyp cos	0	0	0	0	Deg	0
+T17	core	0 . 5 Inv Hyp tan	~0.549306144334055	0	0	0	Deg	0
+T18	core	Rad 1 Hyp sin	~1.175201193643801	0	0	0	Rad	0
+T19	core	Rad C	0	0	0	0	Rad	0
+I01	core	9 Inv x²	3	0	0	0	Deg	0
+I02	core	8 Inv x³	2	0	0	0	Deg	0
+I03	core	3 Inv log	1000	0	0	0	Deg	0
+I04	core	1 Inv ln	~2.718281828459045	0	0	0	Deg	0
+I05	core	1 . 5 ± Inv Int	-0.5	0	0	0	Deg	0
+I06	core	1 . 5 ± Int	-1	0	0	0	Deg	0
+I07	core	1 . 5 dms	1.3	0	0	0	Deg	0
+I08	core	1 . 3 Inv dms	1.5	0	0	0	Deg	0
+I09	core	Inv π	~6.283185307179586	0	0	0	Deg	0
+I10	core	8 Inv Lsh 1 =	4	0	0	0	Deg	0
+I11	core	8 Inv ^ 3 =	2	0	0	0	Deg	0
+I12	core	9 Inv Hyp x²	3	0	0	1	Deg	0
+I13	core	2 Inv 1/x	0.5	0	1	0	Deg	0
+I14	core	2 Inv + 3 =	5	0	1	0	Deg	0
+I15	core	Inv Hyp 30	30	0	1	1	Deg	0
+I16	core	Inv Inv Hyp Hyp	0	0	0	0	Deg	0
+I17	core	1 Inv Hyp CE	0	0	0	0	Deg	0
+I18	core	Inv Hyp C	0	0	0	0	Deg	0
+I19	core	2 Inv sin CE	0	0	0	0	Deg	0
+I20	core	1 Inv Hyp !	1	0	1	1	Deg	0
+I21	D8	3 Inv 4	34	0	1	0	Deg	0
+I22	D8	8 Inv ^	8	0	0	0	Deg	0
+I23	D8	8 ^ 3 Inv =	512	0	1	0	Deg	0
+I24	D8	8 Inv ^ 3 = =	~1.259921049894873	0	0	0	Deg	0
+I25	D8	8 Inv ^ 3 x² =	~1.259921049894873	0	0	0	Deg	0

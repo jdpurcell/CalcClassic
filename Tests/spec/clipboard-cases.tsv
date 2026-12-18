@@ -1,0 +1,109 @@
+id	basis	mode	profile	group	before	paste_json	after	copy_json	immediate	final	memory	radix
+C01	core	Std	us	0		null		"0"	0.	0.	0	10
+C02	core	Std	us	0	12	null		"12"	12.	12.	0	10
+C03	core	Std	us	0	12 .	null		"12."	12.	12.	0	10
+C04	core	Std	us	0	12 . 0 0	null		"12.00"	12.00	12.00	0	10
+C05	core	Std	us	0	12 . 0 0 =	null		"12"	12.	12.	0	10
+C06	core	Std	us	0	1234 . 0 ±	null		"-1234.0"	-1234.0	-1234.0	0	10
+C07	core	Std	us	0	1 ÷ 3 =	null		"0.33333333333333333333333333333333"	0.33333333333333333333333333333333	0.33333333333333333333333333333333	0	10
+C08	core	Std	us	0	10000000000000000 × 10000000000000000 =	null		"1.e+32"	1.e+32	1.e+32	0	10
+C09	core	Std	us	1	1234 . 5 0	null		"1234.50"	1,234.50	1,234.50	0	10
+C10	core	Std	eu	1	1234 . 0 ±	null		"-1234,0"	-1.234,0	-1.234,0	0	10
+C11	core	Sci	us	1	Hex ABCDEF	null		"ABCDEF"	AB CDEF	AB CDEF	0	16
+C12	core	Sci	us	1	Bin Byte 10101100	null		"10101100"	1010 1100	1010 1100	0	2
+C13	core	Std	us	0	12 .	null	3	"12."	12.	12.3	0	10
+C14	core	Std	us	0	12	null	3	"12"	12.	123.	0	10
+C15	core	Std	us	0	12 + 3 =	null	=	"15"	15.	18.	0	10
+C16	core	Std	us	0	1 ÷ 3 =	null	× 3 =	"0.33333333333333333333333333333333"	0.33333333333333333333333333333333	1.	0	10
+C17	core	Std	us	0	12 + 3	null	4 =	"3"	3.	46.	0	10
+C18	core	Std	us	0	200 + 10 %	null	=	"20"	20.	220.	0	10
+C19	D18	Std	us	0	12 +	null	3 =	"12"	12.	15.	0	10
+C20	D18	Std	us	0	12 +	null	=	"12"	12.	24.	0	10
+C21	core	Std	us	0	1 ÷ 0 =	null		null	Cannot divide by zero.	Cannot divide by zero.	0	10
+N01	core	Std	us	0		"123"		null	123.	123.	0	10
+N02	core	Std	us	0		"000.00"		null	0.00	0.00	0	10
+N03	core	Std	us	0		"-0.5"		null	-0.5	-0.5	0	10
+N04	core	Std	us	0		"-.5"		null	-0.5	-0.5	0	10
+N05	core	Std	us	0		"  -0.25  "		null	-0.25	-0.25	0	10
+N06	core	Std	us	0		"1,234.50"		null	1234.50	1234.50	0	10
+N07	core	Std	us	0		"-000"		null	0.	0.	0	10
+N08	core	Std	us	0		"1e3"		null	1.e+3	1.e+3	0	10
+N09	core	Std	us	0		"1e+3"		null	1.e+3	1.e+3	0	10
+N10	core	Std	us	0		"1e-3"		null	1.e-3	1.e-3	0	10
+N11	core	Std	us	0		"1e-3="		null	0.001	0.001	0	10
+N12	core	Std	us	0		"-2e-3="		null	-0.002	-0.002	0	10
+N13	core	Std	us	0		"-1.5e+2="		null	-150.	-150.	0	10
+N14	core	Std	eu	1		"1.234,50"		null	1.234,50	1.234,50	0	10
+N15	core	Std	eu	0		"0,5"		null	0,5	0,5	0	10
+N16	core	Std	us	0	7	"12.00"	3	null	12.00	12.003	0	10
+N17	core	Std	us	0	12 +	"3"	=	null	3.	15.	0	10
+N18	core	Std	us	0	9 ×	"-3"	=	null	-3.	-27.	0	10
+N19	core	Std	us	0	12 + 3	"1"	=	null	1.	13.	0	10
+N20	core	Std	us	0	9 +	"1e3"	=	null	1.e+3	1009.	0	10
+N21	core	Std	us	0		"1.20e-3"	Copy	"1.20e-3"	1.20e-3	1.20e-3	0	10
+N22	core	Std	us	0		"12."	Copy	"12."	12.	12.	0	10
+N23	D19	Std	us	0		"1E-3="		null	0.001	0.001	0	10
+N24	D19	Std	us	0		"1E3"	=	null	1.e+3	1000.	0	10
+N25	D19	Std	us	0	9 ×	"+3"	=	null	3.	27.	0	10
+X01	core	Std	us	0		"2+3*4="		null	20.	20.	0	10
+X02	core	Sci	us	0		"2+3*4="		null	14.	14.	0	10
+X03	core	Sci	us	0		"(2+3)*4="		null	20.	20.	0	10
+X04	core	Std	us	0		"200+10%="		null	220.	220.	0	10
+X05	core	Sci	us	0		"17%5="		null	2.	2.	0	10
+X06	core	Std	us	0		"20/4="		null	5.	5.	0	10
+X07	core	Std	us	0		"-2+3="		null	1.	1.	0	10
+X08	core	Std	us	0		"0.5-0.2="		null	0.3	0.3	0	10
+X09	core	Std	us	0		"2 * 3 + 4 ="		null	10.	10.	0	10
+X10	core	Std	us	0		"2+3*4"	=	null	4.	20.	0	10
+X11	core	Sci	us	0		"2+3*4"	=	null	4.	14.	0	10
+X12	core	Std	us	0	4 +	"12+3"	=	null	3.	19.	0	10
+X13	core	Std	us	0	9 ×	"2+3="		null	21.	21.	0	10
+X14	D20	Std	us	0		"2*-3="		null	-6.	-6.	0	10
+X15	D20	Std	us	0		"1/0="	Clear 5	null	Cannot divide by zero.	5.	0	10
+B01	core	Sci	us	0	Hex Byte	"ff"		null	FF	FF	0	16
+B02	core	Sci	us	0	Hex	"1e3"		null	1E3	1E3	0	16
+B03	core	Sci	us	0	Hex	"1E3"		null	1E3	1E3	0	16
+B04	core	Sci	us	0	Hex Byte	"FF+1="		null	0	0	0	16
+B05	core	Sci	us	0	Hex	"10+10="		null	20	20	0	16
+B06	core	Sci	us	0	Bin Byte	"1000 0001"		null	10000001	10000001	0	2
+B07	core	Sci	us	0	Hex	"AB CDEF"		null	ABCDEF	ABCDEF	0	16
+B08	core	Sci	us	0	Oct Byte	"377"	Dec	null	377	255.	0	10
+B09	core	Sci	us	0	Bin Byte	"1010"	Dec	null	1010	10.	0	10
+B10	core	Sci	us	0	Hex Byte	"-FF"	Dec	null	-FF	1.	0	10
+B11	D19	Sci	us	0	Bin Byte 1	"1021"		null	1	1	0	2
+B12	D19	Sci	us	0	Hex Byte 1	"100"		null	1	1	0	16
+B13	D19	Sci	us	0	Oct Byte 1	"400"		null	1	1	0	8
+B14	D19	Sci	us	0	Hex Byte 1	"0.5"		null	1	1	0	16
+B15	D19	Sci	us	0	Hex Byte 1	"0x1A"		null	1	1	0	16
+V01	D19	Std	us	0	77	"1,2,3"		null	77.	77.	0	10
+V02	D19	Std	us	0	77	"1,5"		null	77.	77.	0	10
+V03	D19	Std	us	0	77	"1 2 3"		null	77.	77.	0	10
+V04	D19	Std	us	0	77	"12\r\n34"		null	77.	77.	0	10
+V05	D19	Std	us	0	77	"1\t2"		null	77.	77.	0	10
+V06	D19	Std	us	0	77	"1.2.3"		null	77.	77.	0	10
+V07	D19	Std	us	0	77	"12?34"		null	77.	77.	0	10
+V08	D19	Std	us	0	77	"12a34"		null	77.	77.	0	10
+V09	D19	Std	us	0	77	"123abc"		null	77.	77.	0	10
+V10	D19	Std	us	0	77	"1e"		null	77.	77.	0	10
+V11	D19	Std	us	0	77	"1e-"		null	77.	77.	0	10
+V12	D19	Std	us	0	77	"1e12345"		null	77.	77.	0	10
+V13	D19	Std	us	0	77	"1e2.3"		null	77.	77.	0	10
+V14	D19	Std	us	0	77	"--3"		null	77.	77.	0	10
+V15	D19	Std	us	0	77	"111111111111111111111111111111111"		null	77.	77.	0	10
+V16	D19	Std	us	0	77	"0xFF"		null	77.	77.	0	10
+V17	D19	Std	eu	0	77	"1.5"		null	77,	77,	0	10
+V18	D19	Std	eu	0	77	"1,2,3"		null	77,	77,	0	10
+V19	D19	Std	us	0	77	"12?34"	5	null	77.	775.	0	10
+K01	D20	Std	us	0	7	"1+"		null	7.	7.	0	10
+K02	D20	Std	us	0	7	"1+2=3"		null	7.	7.	0	10
+K03	D20	Std	us	0	7	"2^3="		null	7.	7.	0	10
+K04	D20	Std	us	0	7	"2y3="		null	7.	7.	0	10
+K05	D20	Std	us	0	7	"30s"		null	7.	7.	0	10
+K06	D20	Std	us	0	7	"9q3"		null	7.	7.	0	10
+K07	D20	Std	us	0	7	"12:m"		null	7.	7.	0	10
+K08	D20	Std	us	0	7	"1x+3"		null	7.	7.	0	10
+K09	D20	Std	us	0	7	"1/0=9"		null	7.	7.	0	10
+K10	D20	Std	us	0	7 MS	":c"		null	7.	7.	7	10
+K11	D20	Std	us	0	7 MS	":p"		null	7.	7.	7	10
+K12	D20	Sci	us	0	7	":5ff:6"		null	7.	7.	0	10
+K13	D20	Std	us	0	7 MS Clear	":r"		null	0.	0.	7	10

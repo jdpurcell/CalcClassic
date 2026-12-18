@@ -1,0 +1,79 @@
+id	basis	layout	UseSep	legacy_layout	legacy_UseSep	deny	actions	mode	display	memory	group	radix	bits	angle	FE	Inv	Hyp	error	depth	slots	pending	open	count
+MT01	core					0		Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT02	core	0	0			0		Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT03	core	0	1			0		Scientific	0.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT04	core	1	0			0		Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT05	core	1	1			0		Standard	0.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT06	core	2	1			0		Standard	0.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT07	core	0	2			0		Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT08	core	4294967295	4294967295	0	1	0		Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT09	core	short	text			0		Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT10	core	0	1	1	0	0		Scientific	0.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT11	core					1		Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT12	D25			0	1	0		Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT13	D25	text	short	0	1	0		Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT14	D25	1			1	0		Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT15	core					0	Scientific	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT16	core	0				0	Standard	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT17	core					0	1234 . 50 Standard 6	Standard	1234.506	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT18	core					0	Scientific 123 Scientific 4	Scientific	1234.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT19	core					0	Scientific Hex Byte FF Scientific	Scientific	FF	0	0	16	8	0	0	0	0	0	0	0	0	0	0
+MT20	core					0	Scientific Sta 3 Dat Scientific	Scientific	3.	0	0	10	64	0	0	0	0	0	0	0	0	1	1
+MT21	core					0	12 . 50 Scientific	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT22	core					0	12 + 3 = Scientific	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT23	core					0	Scientific 2 + 3 × 4 = Standard	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT24	core					0	7 MS 123 Scientific MR	Scientific	7.	7	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT25	core					0	Scientific 1 ÷ 3 = MS Standard MR × 3 =	Standard	1.	1/3	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT26	core					0	Scientific Hex FF MS Standard MR	Standard	255.	255	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT27	core					0	Scientific Rad Hex Word Standard Scientific Hex	Scientific	0	0	0	16	16	1	0	0	0	0	0	0	0	0	0
+MT28	core					0	Scientific Grad Standard Scientific	Scientific	0.	0	0	10	64	2	0	0	0	0	0	0	0	0	0
+MT29	core					0	Scientific Hex Byte FF Standard	Standard	0.	0	0	10	8	0	0	0	0	0	0	0	0	0	0
+MT30	core					0	Scientific Sta Standard	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT31	core					0	Scientific Sta 4 Dat Standard	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT32	D26					0	Scientific Sta 4 Dat Standard Scientific Sta	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	1	1
+MT33	D26					0	Scientific Sta 4 Dat 6 Dat Standard Scientific Sta Sum	Scientific	10.	0	0	10	64	0	0	0	0	0	0	0	0	1	2
+MT34	D23					0	12 + Scientific	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT35	D23					0	12 × 4 Scientific 3 =	Scientific	3.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT36	D23					0	12 + 3 = Scientific =	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT37	D23					0	Scientific 12 + 3 = Standard =	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT38	D23					0	Scientific 2 + 3 × 4 Standard	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT39	D23					0	Scientific ( 4 + 3 Standard	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT40	D23					0	Scientific Rad Inv Hyp Standard Scientific	Scientific	0.	0	0	10	64	1	0	0	0	0	0	0	0	0	0
+MT41	D23					0	Scientific F-E 2 Standard	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT42	D23					0	Scientific F-E Standard 3 =	Standard	3.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT43	D23					0	Scientific F-E Standard Scientific	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT44	core					0	1234 Group	Standard	1,234.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT45	core					0	1234 . 50 Group 6	Standard	1,234.506	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT46	core					0	Group 1234 . 50 Group	Standard	1234.50	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT47	core					0	Scientific Group Hex ABCDEF	Scientific	AB CDEF	0	1	16	64	0	0	0	0	0	0	0	0	0	0
+MT48	core					0	Group Scientific 12345	Scientific	12,345.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT49	core					0	Scientific Group Standard 12345	Standard	12,345.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT50	core					0	Scientific Sta 2 Dat Group	Scientific	2.	0	1	10	64	0	0	0	0	0	0	0	0	1	1
+MT51	core					0	12 + 3 = Group =	Standard	18.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT52	core					0	12 + 3 = Standard =	Standard	18.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT53	D24					0	1234 + Group	Standard	1,234.	0	1	10	64	0	0	0	0	0	0	0	1	0	0
+MT54	D24					0	12 + Group =	Standard	24.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT55	D24					0	1234 + Standard	Standard	1234.	0	0	10	64	0	0	0	0	0	0	0	1	0	0
+MT56	D24					0	Scientific 12 + Scientific =	Scientific	24.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT57	D24					0	1234 . 50 EU	Standard	1234,50	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT58	D24					0	Group 1234 . 50 EU 6	Standard	1.234,506	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT59	D24					0	12 + EU 3 =	Standard	15,	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT60	D24					0	9 MS 12 × US 3 =	Standard	36.	9	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT61	D24					0	Scientific Sta 4 Dat EU	Scientific	4,	0	0	10	64	0	0	0	0	0	0	0	0	1	1
+MT62	core					0	EU 1234 . 50 Group	Standard	1.234,50	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT63	D24					0	EU Group 1234 US 5	Standard	12,345.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT64	core					0	8 ÷ 0 = Scientific	Standard	Cannot divide by zero.	0	0	10	64	0	0	0	0	1	0	0	0	0	0
+MT65	core					0	Scientific 8 ÷ 0 = Standard	Scientific	Cannot divide by zero.	0	0	10	64	0	0	0	0	1	0	0	0	0	0
+MT66	core					0	8 ÷ 0 = Group	Standard	Cannot divide by zero.	0	0	10	64	0	0	0	0	1	0	0	0	0	0
+MT67	core					0	8 ÷ 0 = Clear Scientific	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT68	core					0	Scientific Restart	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT69	core					0	Group Restart 1234	Standard	1,234.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT70	core					0	Group Scientific Restart 1234	Scientific	1,234.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT71	core					0	Scientific Group Standard Group Restart	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT72	core					0	Scientific 9 MS Rad Hex Byte Group Restart	Scientific	0.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT73	core					0	Scientific Sta 2 Dat F-E Inv Hyp Restart	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT74	core					0	Scientific ( 2 + 3 Restart	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT75	core					0	Scientific 8 ÷ 0 = Restart	Scientific	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT76	core					1	Scientific Group 1234	Scientific	1,234.	0	1	10	64	0	0	0	0	0	0	0	0	0	0
+MT77	core					1	Scientific Group Restart	Standard	0.	0	0	10	64	0	0	0	0	0	0	0	0	0	0
+MT78	core					0	EU Scientific Group Restart 1234	Scientific	1.234,	0	1	10	64	0	0	0	0	0	0	0	0	0	0

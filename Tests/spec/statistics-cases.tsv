@@ -1,0 +1,99 @@
+id	basis	actions	expected	open	count	selected	values	memory	Inv	Hyp	rejected
+ST01	core	Sta Sum	0	1	0	0		0	0	0	0
+ST02	core	Sta Inv Sum	0	1	0	0		0	0	0	0
+ST03	D16	Sta Ave	need-1	1	0	0		0	0	0	0
+ST04	D16	Sta Inv Ave	need-1	1	0	0		0	0	0	0
+ST05	D16	Sta s	need-2	1	0	0		0	0	0	0
+ST06	D16	Sta Inv s	need-1	1	0	0		0	0	0	0
+ST07	core	Sta 7 Dat Sum	7	1	1	1	7	0	0	0	0
+ST08	core	Sta 7 Dat Inv Sum	49	1	1	1	7	0	0	0	0
+ST09	core	Sta 7 Dat Ave	7	1	1	1	7	0	0	0	0
+ST10	core	Sta 7 Dat Inv Ave	49	1	1	1	7	0	0	0	0
+ST11	D16	Sta 7 Dat s	need-2	1	1	1	7	0	0	0	0
+ST12	core	Sta 7 Dat Inv s	0	1	1	1	7	0	0	0	0
+ST13	core	Sta 2 Dat 4 Dat Sum	6	1	2	2	2 | 4	0	0	0	0
+ST14	core	Sta 2 Dat 4 Dat Inv Sum	2e+1	1	2	2	2 | 4	0	0	0	0
+ST15	core	Sta 2 Dat 4 Dat Ave	3	1	2	2	2 | 4	0	0	0	0
+ST16	core	Sta 2 Dat 4 Dat Inv Ave	1e+1	1	2	2	2 | 4	0	0	0	0
+ST17	core	Sta 2 Dat 4 Dat s	1.4142135623730950488016887242097	1	2	2	2 | 4	0	0	0	0
+ST18	core	Sta 2 Dat 4 Dat Inv s	1	1	2	2	2 | 4	0	0	0	0
+ST19	core	Sta 1 Dat 2 Dat 3 Dat Sum	6	1	3	3	1 | 2 | 3	0	0	0	0
+ST20	core	Sta 1 Dat 2 Dat 3 Dat Inv Sum	14	1	3	3	1 | 2 | 3	0	0	0	0
+ST21	core	Sta 1 Dat 2 Dat 3 Dat Ave	2	1	3	3	1 | 2 | 3	0	0	0	0
+ST22	core	Sta 1 Dat 2 Dat 3 Dat Inv Ave	4.6666666666666666666666666666667	1	3	3	1 | 2 | 3	0	0	0	0
+ST23	core	Sta 1 Dat 2 Dat 3 Dat s	1	1	3	3	1 | 2 | 3	0	0	0	0
+ST24	core	Sta 1 Dat 2 Dat 3 Dat Inv s	0.81649658092772603273242802490196	1	3	3	1 | 2 | 3	0	0	0	0
+ST25	core	Sta 2 Dat 4 Dat 4 Dat 4 Dat 5 Dat 5 Dat 7 Dat 9 Dat Sum	4e+1	1	8	8	2 | 4 | 4 | 4 | 5 | 5 | 7 | 9	0	0	0	0
+ST26	core	Sta 2 Dat 4 Dat 4 Dat 4 Dat 5 Dat 5 Dat 7 Dat 9 Dat Inv Sum	232	1	8	8	2 | 4 | 4 | 4 | 5 | 5 | 7 | 9	0	0	0	0
+ST27	core	Sta 2 Dat 4 Dat 4 Dat 4 Dat 5 Dat 5 Dat 7 Dat 9 Dat Ave	5	1	8	8	2 | 4 | 4 | 4 | 5 | 5 | 7 | 9	0	0	0	0
+ST28	core	Sta 2 Dat 4 Dat 4 Dat 4 Dat 5 Dat 5 Dat 7 Dat 9 Dat Inv Ave	29	1	8	8	2 | 4 | 4 | 4 | 5 | 5 | 7 | 9	0	0	0	0
+ST29	core	Sta 2 Dat 4 Dat 4 Dat 4 Dat 5 Dat 5 Dat 7 Dat 9 Dat s	2.138089935299395077476427847038	1	8	8	2 | 4 | 4 | 4 | 5 | 5 | 7 | 9	0	0	0	0
+ST30	core	Sta 2 Dat 4 Dat 4 Dat 4 Dat 5 Dat 5 Dat 7 Dat 9 Dat Inv s	2	1	8	8	2 | 4 | 4 | 4 | 5 | 5 | 7 | 9	0	0	0	0
+ST31	core	Sta 4 ± Dat 0 Dat 2 Dat 2 Dat Sum	0	1	4	4	-4 | 0 | 2 | 2	0	0	0	0
+ST32	core	Sta 4 ± Dat 0 Dat 2 Dat 2 Dat Inv Sum	24	1	4	4	-4 | 0 | 2 | 2	0	0	0	0
+ST33	core	Sta 4 ± Dat 0 Dat 2 Dat 2 Dat Ave	0	1	4	4	-4 | 0 | 2 | 2	0	0	0	0
+ST34	core	Sta 4 ± Dat 0 Dat 2 Dat 2 Dat Inv Ave	6	1	4	4	-4 | 0 | 2 | 2	0	0	0	0
+ST35	core	Sta 4 ± Dat 0 Dat 2 Dat 2 Dat s	2.8284271247461900976033774484194	1	4	4	-4 | 0 | 2 | 2	0	0	0	0
+ST36	core	Sta 4 ± Dat 0 Dat 2 Dat 2 Dat Inv s	2.4494897427831780981972840747059	1	4	4	-4 | 0 | 2 | 2	0	0	0	0
+ST37	core	Sta 0 . 1 Dat 0 . 2 Dat 0 . 3 Dat Sum	0.6	1	3	3	1/10 | 1/5 | 3/10	0	0	0	0
+ST38	core	Sta 0 . 1 Dat 0 . 2 Dat 0 . 3 Dat Inv Sum	0.14	1	3	3	1/10 | 1/5 | 3/10	0	0	0	0
+ST39	core	Sta 0 . 1 Dat 0 . 2 Dat 0 . 3 Dat Ave	0.2	1	3	3	1/10 | 1/5 | 3/10	0	0	0	0
+ST40	core	Sta 0 . 1 Dat 0 . 2 Dat 0 . 3 Dat Inv Ave	0.046666666666666666666666666666667	1	3	3	1/10 | 1/5 | 3/10	0	0	0	0
+ST41	core	Sta 0 . 1 Dat 0 . 2 Dat 0 . 3 Dat s	0.1	1	3	3	1/10 | 1/5 | 3/10	0	0	0	0
+ST42	core	Sta 0 . 1 Dat 0 . 2 Dat 0 . 3 Dat Inv s	0.081649658092772603273242802490196	1	3	3	1/10 | 1/5 | 3/10	0	0	0	0
+ST43	core	Sta 5 Dat 5 Dat 5 Dat Sum	15	1	3	3	5 | 5 | 5	0	0	0	0
+ST44	core	Sta 5 Dat 5 Dat 5 Dat Inv Sum	75	1	3	3	5 | 5 | 5	0	0	0	0
+ST45	core	Sta 5 Dat 5 Dat 5 Dat Ave	5	1	3	3	5 | 5 | 5	0	0	0	0
+ST46	core	Sta 5 Dat 5 Dat 5 Dat Inv Ave	25	1	3	3	5 | 5 | 5	0	0	0	0
+ST47	core	Sta 5 Dat 5 Dat 5 Dat s	0	1	3	3	5 | 5 | 5	0	0	0	0
+ST48	core	Sta 5 Dat 5 Dat 5 Dat Inv s	0	1	3	3	5 | 5 | 5	0	0	0	0
+ST49	core	Sta 1000000000000000000000000000000 Dat 1000000000000000000000000000002 Dat Sum	2000000000000000000000000000002	1	2	2	1000000000000000000000000000000 | 1000000000000000000000000000002	0	0	0	0
+ST50	core	Sta 1000000000000000000000000000000 Dat 1000000000000000000000000000002 Dat Inv Sum	2.000000000000000000000000000004e+60	1	2	2	1000000000000000000000000000000 | 1000000000000000000000000000002	0	0	0	0
+ST51	core	Sta 1000000000000000000000000000000 Dat 1000000000000000000000000000002 Dat Ave	1000000000000000000000000000001	1	2	2	1000000000000000000000000000000 | 1000000000000000000000000000002	0	0	0	0
+ST52	core	Sta 1000000000000000000000000000000 Dat 1000000000000000000000000000002 Dat Inv Ave	1.000000000000000000000000000002e+60	1	2	2	1000000000000000000000000000000 | 1000000000000000000000000000002	0	0	0	0
+ST53	core	Sta 1000000000000000000000000000000 Dat 1000000000000000000000000000002 Dat s	1.4142135623730950488016887242097	1	2	2	1000000000000000000000000000000 | 1000000000000000000000000000002	0	0	0	0
+ST54	core	Sta 1000000000000000000000000000000 Dat 1000000000000000000000000000002 Dat Inv s	1	1	2	2	1000000000000000000000000000000 | 1000000000000000000000000000002	0	0	0	0
+ST55	core	Sta	0	1	0	0		0	0	0	0
+ST56	core	12 Sta 3 Dat	123	1	1	1	123	0	0	0	0
+ST57	core	Sta 7 Dat Sta	7	1	1	1	7	0	0	0	0
+ST58	core	Sta 7 Dat RET	7	1	1	1	7	0	0	0	0
+ST59	core	Sta 7 Dat Close	7	0	0	0		0	0	0	0
+ST60	core	Sta 7 Dat Close Sta	7	1	0	0		0	0	0	0
+ST61	core	Sta 4 Dat Dat Dat Sum	12	1	3	3	4 | 4 | 4	0	0	0	0
+ST62	core	Sta 2 Dat 4 Dat 5 Inv Dat	5	1	3	3	2 | 4 | 5	0	0	0	0
+ST63	core	Sta 1 Dat 2 Dat Hyp Inv Dat	2	1	3	3	1 | 2 | 2	0	0	1	0
+ST64	core	Sta 9 Dat Hyp Inv Ave	81	1	1	1	9	0	0	1	0
+ST65	core	Sta 1 . 2 0 Dat	1.2	1	1	1	6/5	0	0	0	0
+ST66	core	Sta 2 Dat 3 Dat Sum Dat Ave	3.3333333333333333333333333333333	1	3	3	2 | 3 | 5	0	0	0	0
+ST67	core	Sta 1 ÷ 3 = Dat C LOAD × 3 =	1	1	1	1	1/3	0	0	0	0
+ST68	core	Sta 7 Dat 9 Dat #1 8 Dat	8	1	3	3	7 | 9 | 8	0	0	0	0
+ST69	core	Sta 7 Dat 9 Dat #1 RET	9	1	2	1	7 | 9	0	0	0	0
+ST70	core	Sta 7 Dat 9 Dat #1 LOAD	7	1	2	1	7 | 9	0	0	0	0
+ST71	core	Sta 7 Dat 9 Dat #1 Double	7	1	2	1	7 | 9	0	0	0	0
+ST72	core	Sta 3 Dat 5 Dat #1 LOAD 2	2	1	2	1	3 | 5	0	0	0	0
+ST73	core	Sta 3 Dat 5 Dat #1 LOAD Dat Sum	11	1	3	3	3 | 5 | 3	0	0	0	0
+ST74	core	Sta CD	0	1	0	0		0	0	0	1
+ST75	core	Sta LOAD	0	1	0	0		0	0	0	1
+ST76	core	Sta 1 Dat 2 Dat 3 Dat #1 CD LOAD	2	1	2	1	2 | 3	0	0	0	0
+ST77	core	Sta 1 Dat 2 Dat 3 Dat #2 CD LOAD	3	1	2	2	1 | 3	0	0	0	0
+ST78	core	Sta 1 Dat 2 Dat 3 Dat CD LOAD	2	1	2	2	1 | 2	0	0	0	0
+ST79	core	Sta 1 Dat 2 Dat 3 Dat #1 CD	3	1	2	1	2 | 3	0	0	0	0
+ST80	core	Sta 2 Dat 2 Dat 3 Dat #2 CD Sum	5	1	2	2	2 | 3	0	0	0	0
+ST81	core	Sta 5 Dat CD	5	1	0	0		0	0	0	0
+ST82	core	Sta 5 Dat CD 6 Dat LOAD	6	1	1	1	6	0	0	0	0
+ST83	core	Sta 2 Dat 3 Dat 4 Dat #2 CD 5 Dat Sum	11	1	3	3	2 | 4 | 5	0	0	0	0
+ST84	core	Sta CAD	0	1	0	0		0	0	0	0
+ST85	core	Sta 4 Dat 5 Dat CAD	5	1	0	0		0	0	0	0
+ST86	core	Sta 42 Dat 9 Dat 2 Dat #2 CAD 7 Dat	7	1	1	1	7	0	0	0	0
+ST87	core	Sta 1 Dat C 9 MS CAD MR	9	1	0	0		9	0	0	0
+ST88	core	Sta 7 Dat C Sum	7	1	1	1	7	0	0	0	0
+ST89	core	Sta 7 Dat CE Sum	7	1	1	1	7	0	0	0	0
+ST90	core	Sta 2 Dat 4 Dat C 99 Ave	3	1	2	2	2 | 4	0	0	0	0
+ST91	core	Sta 2 Dat 3 Dat 10 + Sum =	15	1	2	2	2 | 3	0	0	0	0
+ST92	core	Sta 2 Dat 3 Dat 10 + Ave =	12.5	1	2	2	2 | 3	0	0	0	0
+ST93	core	Sta 2 Dat 3 Dat 10 + #1 LOAD =	12	1	2	1	2 | 3	0	0	0	0
+ST94	core	Sta 2 Dat 9 + 3 Dat =	12	1	2	2	2 | 3	0	0	0	0
+ST95	core	Sta 2 Dat 4 Dat Ave + 5 =	8	1	2	2	2 | 4	0	0	0	0
+ST96	D17	Sta 9 + Dat	9	1	1	1	9	0	0	0	0
+ST97	D17	Sta 2 Dat 9 + Dat Sum	11	1	2	2	2 | 9	0	0	0	0
+ST98	D17	Sta 7 Dat 9 + Dat =	18	1	2	2	7 | 9	0	0	0	0

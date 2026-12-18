@@ -1,0 +1,27 @@
+id	basis	actions	expected	memory
+R01	D3	2 + 3 = BS =	value=8	0
+R02	D3	2 + 3 = MC =	value=8	0
+R03	D3	2 + 3 = MS =	value=8	5
+R04	D3	2 + 3 = M+ =	value=8	5
+R05	D3	2 + 3 = MR =	value=0	0
+R06	D3	2 + 3 = CE =	value=0	0
+R07	D3	2 + 3 = C =	value=0	0
+R08	D3	2 + 3 = ± =	value=-5	0
+R09	D3	2 + 3 = 1/x =	value=0.2	0
+R10	D3	2 + 3 = . 5 =	value=0.5	0
+R11	D3	2 + 3 = 9 = =	value=9	0
+R12	D3	2 + 3 = 9 + 1 =	value=10	0
+R13	D3	2 + 3 = % =	value=0.05	0
+R14	D3	6 + 3 = √ =	value=3	0
+W01	D3	8 + M+ MR =	value=16	8
+W02	D3	8 + MS =	value=16	8
+W03	D3	8 + MC =	value=16	0
+W04	D3	8 + ±	value=-8	0
+W05	core	8 + % =	value=8.64	0
+W06	core	8 + CE =	value=8	0
+W07	core	8 + BS =	value=16	0
+F01	D4	8 ÷ 0 = CE 2 + 3 =	value=7	0
+F02	D4	8 ÷ 0 = C 2 =	value=2	0
+F03	D4	8 + 0 1/x CE 2 =	value=10	0
+F04	D4	8 + 9 ± √ CE 2 =	value=10	0
+F05	D4	8 ÷ 0 + CE 2 =	value=4	0

@@ -1,0 +1,54 @@
+id	basis	actions	event	menu	group	base	digits	decimal	functions	stats	selectors	selected	memory	depth	Inv	Hyp	paste	box
+UI01	core			106	0	-	0123456789	1	-	-	-	-			0	0		closed
+UI02	core		Empty	106	0	-	0123456789	1	-	-	-	-			0	0	0	closed
+UI03	core		Text	106	0	-	0123456789	1	-	-	-	-			0	0	1	closed
+UI04	core	Group		106	1	-	0123456789	1	-	-	-	-			0	0		closed
+UI05	core	12 MS		106	0	-	0123456789	1	-	-	-	-	M		0	0		closed
+UI06	core	12 MS Clear		106	0	-	0123456789	1	-	-	-	-	M		0	0		closed
+UI07	core	12 MS MC		106	0	-	0123456789	1	-	-	-	-			0	0		closed
+UI08	core	12 MS 12 ± M+		106	0	-	0123456789	1	-	-	-	-			0	0		closed
+UI09	core	7 MS Scientific Standard		106	0	-	0123456789	1	-	-	-	-	M		0	0		closed
+UI10	core	Scientific		107	0	Dec	0123456789	1	1	0	angle	Deg			0	0		closed
+UI11	core	Scientific Rad		107	0	Dec	0123456789	1	1	0	angle	Rad			0	0		closed
+UI12	core	Scientific Grad		107	0	Dec	0123456789	1	1	0	angle	Grad			0	0		closed
+UI13	core	Scientific Rad Hex Dec		107	0	Dec	0123456789	1	1	0	angle	Rad			0	0		closed
+UI14	core	Scientific Group	Text	107	1	Dec	0123456789	1	1	0	angle	Deg			0	0	1	closed
+UI15	core	Scientific Group Hex Dec	Empty	107	1	Dec	0123456789	1	1	0	angle	Deg			0	0	0	closed
+UI16	D27	Scientific Bin		108	0	Bin	01	0	0	0	width	Qword			0	0		closed
+UI17	D27	Scientific Bin Byte	Text	108	0	Bin	01	0	0	0	width	Byte			0	0	1	closed
+UI18	D27	Scientific Group Bin Word	Empty	108	1	Bin	01	0	0	0	width	Word			0	0	0	closed
+UI19	D27	Scientific Bin Dword Dec Bin		108	0	Bin	01	0	0	0	width	Dword			0	0		closed
+UI20	D27	Scientific Oct		108	0	Oct	01234567	0	0	0	width	Qword			0	0		closed
+UI21	D27	Scientific Oct Byte	Text	108	0	Oct	01234567	0	0	0	width	Byte			0	0	1	closed
+UI22	D27	Scientific Group Oct Word	Empty	108	1	Oct	01234567	0	0	0	width	Word			0	0	0	closed
+UI23	D27	Scientific Oct Dword Dec Oct		108	0	Oct	01234567	0	0	0	width	Dword			0	0		closed
+UI24	D27	Scientific Hex		108	0	Hex	0123456789ABCDEF	0	0	0	width	Qword			0	0		closed
+UI25	D27	Scientific Hex Byte	Text	108	0	Hex	0123456789ABCDEF	0	0	0	width	Byte			0	0	1	closed
+UI26	D27	Scientific Group Hex Word	Empty	108	1	Hex	0123456789ABCDEF	0	0	0	width	Word			0	0	0	closed
+UI27	D27	Scientific Hex Dword Dec Hex		108	0	Hex	0123456789ABCDEF	0	0	0	width	Dword			0	0		closed
+UI28	D27	Scientific Hex Byte Dec Grad Oct		108	0	Oct	01234567	0	0	0	width	Byte			0	0		closed
+UI29	core	Scientific Bin Hex Oct Dec		107	0	Dec	0123456789	1	1	0	angle	Deg			0	0		closed
+UI30	core	Scientific Inv		107	0	Dec	0123456789	1	1	0	angle	Deg			1	0		closed
+UI31	core	Scientific Hyp		107	0	Dec	0123456789	1	1	0	angle	Deg			0	1		closed
+UI32	core	Scientific Inv Hyp		107	0	Dec	0123456789	1	1	0	angle	Deg			1	1		closed
+UI33	core	Scientific Inv Hyp ClearEntry		107	0	Dec	0123456789	1	1	0	angle	Deg			0	0		closed
+UI34	core	Scientific 0 Inv Hyp sin		107	0	Dec	0123456789	1	1	0	angle	Deg			0	0		closed
+UI35	core	Scientific 2 MS Inv Hyp		107	0	Dec	0123456789	1	1	0	angle	Deg	M		1	1		closed
+UI36	core	Scientific (		107	0	Dec	0123456789	1	1	0	angle	Deg		(=1	0	0		closed
+UI37	core	Scientific ( (		107	0	Dec	0123456789	1	1	0	angle	Deg		(=2	0	0		closed
+UI38	core	Scientific ( 2 + ( 3 )		107	0	Dec	0123456789	1	1	0	angle	Deg		(=1	0	0		closed
+UI39	core	Scientific ( 2 + ( 3 ) )		107	0	Dec	0123456789	1	1	0	angle	Deg			0	0		closed
+UI40	core	Scientific ( ( 3 Clear		107	0	Dec	0123456789	1	1	0	angle	Deg			0	0		closed
+UI41	core	Scientific 7 MS ( (		107	0	Dec	0123456789	1	1	0	angle	Deg	M	(=2	0	0		closed
+UI42	core	Scientific Sta		107	0	Dec	0123456789	1	1	1	angle	Deg			0	0		visible
+UI43	core	Scientific Sta Sta		107	0	Dec	0123456789	1	1	1	angle	Deg			0	0		visible
+UI44	core	Scientific Sta 5 Dat	RET	107	0	Dec	0123456789	1	1	1	angle	Deg			0	0		visible
+UI45	core	Scientific Sta 5 Dat	Minimize	107	0	Dec	0123456789	1	1	1	angle	Deg			0	0		hidden
+UI46	core	Scientific Sta 5 Dat	Restore	107	0	Dec	0123456789	1	1	1	angle	Deg			0	0		visible
+UI47	core	Scientific Sta 5 Dat	Close	107	0	Dec	0123456789	1	1	0	angle	Deg			0	0		closed
+UI48	D27	Scientific Sta Hex		108	0	Hex	0123456789ABCDEF	0	0	1	width	Qword			0	0		visible
+UI49	core	Scientific Sta Hex Dec		107	0	Dec	0123456789	1	1	1	angle	Deg			0	0		visible
+UI50	core	Scientific Sta Standard		106	0	-	0123456789	1	-	-	-	-			0	0		closed
+UI51	D27	8 ÷ 0 =	Text	106	0	-	0123456789	1	-	-	-	-			0	0	0	closed
+UI52	D27	Scientific 8 ÷ 0 =	Text	107	0	Dec	0123456789	1	1	0	angle	Deg			0	0	0	closed
+UI53	core	8 ÷ 0 = Clear	Text	106	0	-	0123456789	1	-	-	-	-			0	0	1	closed
